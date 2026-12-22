@@ -13,6 +13,7 @@ from atx_common.reference import (
     mm10_chrsizes,
     pt_sizes,
     ref_dict,
+    rn8_chrsizes,
     rnor6_chrsizes,
 )
 
@@ -45,6 +46,7 @@ __all__ = [
     "mm10_chrsizes",
     "pt_sizes",
     "ref_dict",
+    "rn8_chrsizes",
     "rnor6_chrsizes",
     # latch utils
     "get_channels",

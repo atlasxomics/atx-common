@@ -10,6 +10,7 @@ class Genome(Enum):
     mm10 = "mm10"
     mm39 = "mm39"
     rnor6 = "rnor6"
+    rn8 = "rn8"
 
 
 @runtime_checkable
