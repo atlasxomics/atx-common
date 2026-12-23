@@ -8,7 +8,7 @@ In a workflow Dockerfile (uses a GitHub tarball URL — no `git` binary required
 
 ```dockerfile
 # pin to a release tag so workflows stay stable
-RUN pip install https://github.com/atlasxomics/atx-common/archive/refs/tags/v0.1.0.tar.gz
+RUN pip install https://github.com/atlasxomics/atx-common/archive/refs/tags/v0.2.0.tar.gz
 ```
 
 For local development:
@@ -22,11 +22,11 @@ pip install -e "/path/to/atx-common[analysis]"
 ## What's included
 
 ### `atx_common.types`
-- `Genome` enum (hg38, mm10, mm39, rnor6)
+- `Genome` enum (hg38, mm10, mm39, rnor6, rn8)
 - `HasSpatialDir` / `HasRunInfo` protocols — let your workflow define its own `Run` dataclass while still using shared functions
 
 ### `atx_common.reference`
-- Chromosome sizes: `mm10_chrsizes`, `hg38_chrsizes`, `rnor6_chrsizes`, `chrsizes` (unified dict)
+- Chromosome sizes: `mm10_chrsizes`, `hg38_chrsizes`, `rnor6_chrsizes`, `rn8_chrsizes`, `chrsizes` (unified dict)
 - `ref_dict` — genome annotation GFF3 paths
 - `pt_sizes` — DBiT channel-to-point-size mapping
 - `gene_keys` — mitochondrial/ribosomal gene prefixes per genome

@@ -53,10 +53,20 @@ rnor6_chrsizes = {
     "chr12": 52716770, "chrY": 3310458, "chrM": 16313,
 }
 
+rn8_chrsizes = {
+    "chr1": 270518180, "chr2": 251712708, "chr3": 189428310, "chr4": 184426481,
+    "chr5": 172190305, "chr6": 147156653, "chr7": 137014596, "chr8": 132782436,
+    "chr9": 121768150, "chr10": 107713808, "chr11": 99753367, "chr12": 52308831,
+    "chr13": 109350286, "chr14": 109089856, "chr15": 108192169, "chr16": 91442908,
+    "chr17": 93515804, "chr18": 86134022, "chr19": 74246245, "chr20": 56021148,
+    "chrX": 157758123, "chrY": 59846084, "chrM": 16300,
+}
+
 chrsizes = {
     "mm10": mm10_chrsizes,
     "hg38": hg38_chrsizes,
     "rnor6": rnor6_chrsizes,
+    "rn8": rn8_chrsizes,
 }
 
 # ---------------------------------------------------------------------------
@@ -66,6 +76,7 @@ ref_dict = {
     "mm10": [mm10_chrsizes, "/root/references/gencode_vM25_GRCm38.gff3.gz"],
     "hg38": [hg38_chrsizes, "/root/references/gencode_v41_GRCh38.gff3.gz"],
     "rnor6": [rnor6_chrsizes, "/root/references/rn6_liftoff_mm10_RefSeq.gff3.gz"],
+    "rn8": [rn8_chrsizes, "/root/references/rn8_ensembl116.gff3.gz"],
 }
 
 # ---------------------------------------------------------------------------
@@ -77,12 +88,15 @@ gene_keys = {
         "mm10": ("Mt-", "mt-"),
         "mm39": ("Mt-", "mt-"),
         "rnor6": ("Mt-", "mt-"),
+        # Ensembl 116 names rat mito genes AY172581.*, except one unnamed Mt_rRNA.
+        "rn8": ("AY172581.", "ENSRNOG00000081248", "Mt-", "mt-"),
     },
     "ribosomal": {
         "hg38": ("RPS", "RPL"),
         "mm10": ("Rps", "Rpl"),
         "mm39": ("Rps", "Rpl"),
         "rnor6": ("Rps", "Rpl"),
+        "rn8": ("Rps", "Rpl"),
     },
 }
 
@@ -99,6 +113,7 @@ _blacklist_files = {
     "mm10": "mm10-blacklist.v2.bed",
     "hg38": "hg38-blacklist.v2.bed",
     "rnor6": "rn6_liftOver_mm10-blacklist.v2.bed",
+    "rn8": "rn8_liftOver_mm10-blacklist.v2.bed",
 }
 
 
